@@ -12,20 +12,20 @@
   "hash": "56a0c8615a638bad"
  },
  "capital-gains-tax-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "26b4ca1ee129339a"
+  "date": "2026-12-08",
+  "hash": "08c5c05b63a66096"
  },
  "car-loan-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "0b010d27e6aa646e"
+  "date": "2026-12-08",
+  "hash": "1fd78771d15151db"
  },
  "contact.html": {
   "date": "2026-11-11",
   "hash": "ae1e4be0acf6895f"
  },
  "credit-card-interest-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "d580484457ddf4d2"
+  "date": "2026-12-08",
+  "hash": "e06326b57c7b3af9"
  },
  "disclaimer.html": {
   "date": "2026-11-11",
@@ -36,8 +36,8 @@
   "hash": "12be7ab8a3bc03e2"
  },
  "education-loan-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "1a473f619744778d"
+  "date": "2026-12-08",
+  "hash": "9691ffa2d094d281"
  },
  "emergency-fund-calculator.html": {
   "date": "2026-12-07",
@@ -52,8 +52,8 @@
   "hash": "fbbd95bc461565c8"
  },
  "fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "db051d85f6e72f02"
+  "date": "2026-12-08",
+  "hash": "73b8663cd9828e24"
  },
  "goal-sip-calculator.html": {
   "date": "2026-12-07",
@@ -160,20 +160,20 @@
   "hash": "191010ae5bf5317e"
  },
  "hi/capital-gains-tax-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "df30af1dd064bc1a"
+  "date": "2026-12-08",
+  "hash": "fb9294a8e0ed1f18"
  },
  "hi/car-loan-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "e10025d0117454da"
+  "date": "2026-12-08",
+  "hash": "3ccbc4b86c4dc796"
  },
  "hi/contact.html": {
   "date": "2026-11-23",
   "hash": "1c843d40e719980f"
  },
  "hi/credit-card-interest-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "bc7f82d3fe6ba12c"
+  "date": "2026-12-08",
+  "hash": "19af45dfb4ba1e3c"
  },
  "hi/disclaimer.html": {
   "date": "2026-11-23",
@@ -184,8 +184,8 @@
   "hash": "6b96ec83c9eb1b96"
  },
  "hi/education-loan-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "41d533db093e18b2"
+  "date": "2026-12-08",
+  "hash": "6ab4a572bafac67a"
  },
  "hi/emergency-fund-calculator.html": {
   "date": "2026-12-07",
@@ -200,8 +200,8 @@
   "hash": "cdb5c43f2398f0ab"
  },
  "hi/fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "96095a89c4bf5431"
+  "date": "2026-12-08",
+  "hash": "ff664a3a6587b631"
  },
  "hi/goal-sip-calculator.html": {
   "date": "2026-12-07",
@@ -300,16 +300,16 @@
   "hash": "1c564f66ee6eca5e"
  },
  "hi/home-loan-tax-benefit-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "8781bf7f96c9a83f"
+  "date": "2026-12-08",
+  "hash": "89996df8e8880a89"
  },
  "hi/hra-calculator.html": {
   "date": "2026-12-07",
   "hash": "439f7462768ba825"
  },
  "hi/income-tax-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "874cd7671999e011"
+  "date": "2026-12-08",
+  "hash": "c4df139ed4a966a7"
  },
  "hi/index.html": {
   "date": "2026-11-25",
@@ -324,16 +324,16 @@
   "hash": "5d9b616732f57cd4"
  },
  "hi/loan-against-fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "2341ab90d0895ffa"
+  "date": "2026-12-08",
+  "hash": "8d2eb68ccc72472a"
  },
  "hi/loan-comparison-calculator.html": {
   "date": "2026-12-07",
   "hash": "87f2961ef632754e"
  },
  "hi/loan-prepayment-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "ae14944fa3a75ff5"
+  "date": "2026-12-08",
+  "hash": "d6017b43f206e924"
  },
  "hi/lumpsum-calculator.html": {
   "date": "2026-12-07",
@@ -348,16 +348,16 @@
   "hash": "370d122e0bed0482"
  },
  "hi/nps-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "79a888fb315f45ad"
+  "date": "2026-12-08",
+  "hash": "eb1005112575fb56"
  },
  "hi/nsc-calculator.html": {
   "date": "2026-12-07",
   "hash": "bcd7625bfcceaa74"
  },
  "hi/post-office-mis-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "b792c47488b00a29"
+  "date": "2026-12-08",
+  "hash": "2a39e7fcbbf69742"
  },
  "hi/ppf-calculator.html": {
   "date": "2026-12-07",
@@ -372,12 +372,12 @@
   "hash": "bc624e297d6039d9"
  },
  "hi/rent-vs-buy-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "52a0a03bafa543c0"
+  "date": "2026-12-08",
+  "hash": "e9eac04d737353c5"
  },
  "hi/retirement-planner.html": {
-  "date": "2026-11-23",
-  "hash": "ec01f393bcdb7a11"
+  "date": "2026-12-08",
+  "hash": "d8bb3921d5281b66"
  },
  "hi/salary-hike-calculator.html": {
   "date": "2026-12-07",
@@ -388,8 +388,8 @@
   "hash": "426ec931a064b2f1"
  },
  "hi/scss-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "8a2818ea1e025a03"
+  "date": "2026-12-08",
+  "hash": "9e9b8eb1a80f459c"
  },
  "hi/senior-citizen-tax-calculator.html": {
   "date": "2026-12-07",
@@ -400,28 +400,28 @@
   "hash": "846e3041a60d7157"
  },
  "hi/sip-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "2a3e75b014d0fc8d"
+  "date": "2026-12-08",
+  "hash": "6e961610d104384f"
  },
  "hi/step-up-sip-calculator.html": {
   "date": "2026-12-07",
   "hash": "6f63d3cb96413315"
  },
  "hi/sukanya-samriddhi-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "9582518741e0e63d"
+  "date": "2026-12-08",
+  "hash": "be9537e3bc833286"
  },
  "hi/swp-calculator.html": {
   "date": "2026-12-07",
   "hash": "ca0a5c42a0440b17"
  },
  "hi/tds-on-fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "6c24cccdcb9962cd"
+  "date": "2026-12-08",
+  "hash": "5c2f933d84be1b0d"
  },
  "hi/term-insurance-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "b518b30be0b8b335"
+  "date": "2026-12-08",
+  "hash": "b6b8084620d08633"
  },
  "hi/xirr-calculator.html": {
   "date": "2026-12-07",
@@ -432,16 +432,16 @@
   "hash": "bdba8e771028d0ab"
  },
  "home-loan-tax-benefit-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "75302260a729c2b6"
+  "date": "2026-12-08",
+  "hash": "2ff028139ae3cd58"
  },
  "hra-calculator.html": {
   "date": "2026-12-07",
   "hash": "6eeb8f32dabbf384"
  },
  "income-tax-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "497346672d05b89d"
+  "date": "2026-12-08",
+  "hash": "9f55cf8d8f9a5d80"
  },
  "index.html": {
   "date": "2026-11-25",
@@ -456,16 +456,16 @@
   "hash": "86c699a7411b2a46"
  },
  "loan-against-fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "d5dd114210fba8af"
+  "date": "2026-12-08",
+  "hash": "22687838f41aa4dd"
  },
  "loan-comparison-calculator.html": {
   "date": "2026-12-07",
   "hash": "c93021915b1ad1dd"
  },
  "loan-prepayment-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "798d206e64a2b2de"
+  "date": "2026-12-08",
+  "hash": "e715983aa1fe6c72"
  },
  "lumpsum-calculator.html": {
   "date": "2026-12-07",
@@ -480,16 +480,16 @@
   "hash": "d38e3c277e9b6aeb"
  },
  "nps-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "caef849e0aff4d6b"
+  "date": "2026-12-08",
+  "hash": "7045076df4e14e3e"
  },
  "nsc-calculator.html": {
   "date": "2026-12-07",
   "hash": "45a3917483eaa95d"
  },
  "post-office-mis-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "dca4833990475e6e"
+  "date": "2026-12-08",
+  "hash": "2d022a6b3a88bbf2"
  },
  "ppf-calculator.html": {
   "date": "2026-12-07",
@@ -504,12 +504,12 @@
   "hash": "680cc3f665787b47"
  },
  "rent-vs-buy-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "501ae81b7acc8ed7"
+  "date": "2026-12-08",
+  "hash": "be4f3d7f0dcf357e"
  },
  "retirement-planner.html": {
-  "date": "2026-11-23",
-  "hash": "81ab1a7a62cd3db8"
+  "date": "2026-12-08",
+  "hash": "03bb26297429c597"
  },
  "salary-hike-calculator.html": {
   "date": "2026-12-07",
@@ -520,8 +520,8 @@
   "hash": "85866799d8ef5049"
  },
  "scss-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "fcc0f5482b76e2a0"
+  "date": "2026-12-08",
+  "hash": "1b855c2bcffd3bbe"
  },
  "senior-citizen-tax-calculator.html": {
   "date": "2026-12-07",
@@ -532,28 +532,28 @@
   "hash": "38b756e5777b8564"
  },
  "sip-calculator.html": {
-  "date": "2026-11-23",
-  "hash": "24f9cbee64362681"
+  "date": "2026-12-08",
+  "hash": "6b75fbf3407aa028"
  },
  "step-up-sip-calculator.html": {
   "date": "2026-12-07",
   "hash": "6a647f19b3056ba7"
  },
  "sukanya-samriddhi-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "0a6dfb06f5adeb0d"
+  "date": "2026-12-08",
+  "hash": "a41eb8947a208acf"
  },
  "swp-calculator.html": {
   "date": "2026-12-07",
   "hash": "4eb20f99ef3dfa30"
  },
  "tds-on-fd-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "2944401006947805"
+  "date": "2026-12-08",
+  "hash": "e6b702b8a54340ba"
  },
  "term-insurance-calculator.html": {
-  "date": "2026-11-24",
-  "hash": "2f08c02e7455476e"
+  "date": "2026-12-08",
+  "hash": "430d9a7dd29ee333"
  },
  "xirr-calculator.html": {
   "date": "2026-12-07",
