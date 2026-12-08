@@ -130,13 +130,19 @@ for (const rel of list) {
   }
 
   const head = h.split('</head>')[0];
-  const indexable = !/<meta name="robots" content="[^"]*noindex/.test(head);
+  // Hindi pages hidden from Google get noindex below, but keep their normal structure (breadcrumbs, schema), so they count as indexable here.
+  const hideHi = !!cfg.hideHindiFromGoogle && isHi && !/^hi\/(404|offline)\.html$/.test(rel);
+  const indexable = hideHi || !/<meta name="robots" content="[^"]*noindex/.test(head);
   const isGuide = /^guide-/.test(name);
   const isHome = name === 'index.html';
   const date = dateFor(rel);
 
   // 3a. hreflang: English and Hindi twins point at each other; x-default is the English page.
-  if (indexable && /<link rel="canonical"[^>]*>/.test(h)) {
+  if (cfg.hideHindiFromGoogle) {
+    // Hindi is hidden from Google, so no page should point to a Hindi twin.
+    h = h.replace(/[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?/g, '');
+    if (hideHi) h = h.replace(/<meta name="robots" content="[^"]*">/, '<meta name="robots" content="noindex,follow">');
+  } else if (indexable && /<link rel="canonical"[^>]*>/.test(h)) {
     const enRel = name, hiRel = 'hi/' + name;
     const hasHi = fs.existsSync(path.join(root, hiRel));
     const alts = [['en-IN', urlOf(enRel)]];
@@ -335,11 +341,13 @@ const add = (loc, pr) => rows.push(`  <url><loc>${urlOf(loc)}</loc><lastmod>${da
 add('', '1.0');
 cfg.calculators.forEach(c => add(c[0], '0.9'));
 list.filter(f => !f.startsWith('hi/') && /^guide/.test(f)).forEach(f => add(f, '0.8'));
-list.filter(f => /^hi\/guide/.test(f)).forEach(f => add(f, '0.7'));
-if (list.includes('hi/index.html')) add('hi/index.html', '0.8');
-cfg.calculators.forEach(c => { if (fs.existsSync(path.join(root, 'hi', c[0]))) add('hi/' + c[0], '0.7'); });
+if (!cfg.hideHindiFromGoogle) {
+  list.filter(f => /^hi\/guide/.test(f)).forEach(f => add(f, '0.7'));
+  if (list.includes('hi/index.html')) add('hi/index.html', '0.8');
+  cfg.calculators.forEach(c => { if (fs.existsSync(path.join(root, 'hi', c[0]))) add('hi/' + c[0], '0.7'); });
+}
 cfg.legalPages.forEach(f => add(f, '0.3'));
-cfg.legalPages.forEach(f => { if (fs.existsSync(path.join(root, 'hi', f))) add('hi/' + f, '0.3'); });
+if (!cfg.hideHindiFromGoogle) cfg.legalPages.forEach(f => { if (fs.existsSync(path.join(root, 'hi', f))) add('hi/' + f, '0.3'); });
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join('\n')}\n</urlset>\n`);
 
 console.log(`synced ${list.length} pages (${changed} changed, ${datesChanged} new dates), sitemap has ${rows.length} URLs`);

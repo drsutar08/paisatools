@@ -331,6 +331,8 @@ module.exports = {
 
   // Pages that have a Hindi twin in hi/
   hindiHome: 'hi/index.html',
+  // true = the Hindi pages (hi/) stay for visitors but are hidden from Google: noindex, no hreflang, not in the sitemap.
+  hideHindiFromGoogle: true,
 
   legalPages: ['about.html', 'contact.html', 'privacy-policy.html', 'disclaimer.html']
 };
